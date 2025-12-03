@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Escritório especializado em Direito Previdenciário. Auxílio-Acidente e benefícios por sequelas permanentes. Atendimento em todo o Brasil.">
+    <title>Marcos Orlandi da Silva Advogados | Auxílio-Acidente</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="https://www.genspark.ai/api/files/s/jb2VIUUJ" alt="Marcos Orlandi da Silva Advogados">
+            </div>
+            <a href="https://wa.me/554836230110" class="btn-header" target="_blank">
+                <i class="fab fa-whatsapp"></i> Falar com Advogado
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="headline">Você Sofreu um Acidente ou Ficou Doente e Está com Sequelas Permanentes?</h1>
+                    <p class="subheadline">
+                        Mesmo que você ainda consiga trabalhar, você pode ter direito ao <strong>Auxílio-Acidente</strong> — 
+                        um benefício indenizatório mensal pago pelo INSS. Nosso escritório é especializado em Direito Previdenciário 
+                        e pode ajudar você a garantir esse direito de forma segura e profissional.
+                    </p>
+                    <div class="hero-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Atendimento em todo o Brasil</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Mais de 20 anos de experiência</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Análise do seu caso em até 24h</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/554836230110" class="btn-primary btn-large" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Falar Agora com Advogado
+                    </a>
+                </div>
+                <div class="hero-form">
+                    <div class="form-card">
+                        <h3>Receba Orientação Jurídica Gratuita</h3>
+                        <p class="form-subtitle">Preencha o formulário e nossa equipe entrará em contato em até 24h</p>
+                        <form id="leadForm" class="lead-form">
+                            <div class="form-group">
+                                <label for="name">Nome Completo *</label>
+                                <input type="text" id="name" name="name" required placeholder="Digite seu nome">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">WhatsApp *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(00) 00000-0000">
+                            </div>
+                            <button type="submit" class="btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Solicitar Análise Gratuita
+                            </button>
+                            <p class="form-privacy">
+                                <i class="fas fa-lock"></i> Seus dados estão seguros e protegidos
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O que é o Auxílio-Acidente -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que é o Auxílio-Acidente?</h2>
+                <p class="section-intro">
+                    Entenda de forma clara e objetiva como funciona esse benefício garantido por lei
+                </p>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-icon">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <h3>Benefício Indenizatório</h3>
+                    <p>
+                        O auxílio-acidente é um benefício pago pelo INSS ao segurado que, após ficar doente ou 
+                        sofrer um acidente de qualquer natureza, ficou com <strong>sequelas permanentes</strong> 
+                        (leves, médias ou graves) que reduziram sua capacidade de trabalho.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Você Continua Trabalhando</h3>
+                    <p>
+                        Mesmo com a limitação permanente, você ainda consegue exercer sua atividade profissional. 
+                        Porém, pode enfrentar mais dificuldades no dia a dia ou até precisar ser realocado 
+                        em outra função dentro da empresa.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-icon">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <h3>Comprovação Necessária</h3>
+                    <p>
+                        Para ter direito ao benefício, é necessário comprovar que a sequela é definitiva e 
+                        impacta o desempenho da sua função habitual. A avaliação é feita por perícia médica do INSS.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Compensação Financeira</h3>
+                    <p>
+                        Na prática, o auxílio-acidente funciona como uma <strong>compensação financeira mensal</strong>, 
+                        que pode ser retroativa à data do acidente, respeitando o prazo de até 5 anos.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Reforço na Renda</h3>
+                    <p>
+                        Esse benefício representa um reforço significativo na renda mensal, auxiliando em despesas 
+                        com tratamentos médicos, medicamentos e na manutenção da sua qualidade de vida e dignidade.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Direito Garantido por Lei</h3>
+                    <p>
+                        Se você ficou doente ou sofreu um acidente e teve sua capacidade de trabalho reduzida, 
+                        esse é um <strong>direito garantido por lei</strong> — mesmo que você continue trabalhando. 
+                        Muitos segurados nem imaginam que têm esse direito.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cta-box">
+                <div class="cta-content">
+                    <h3>Você se identifica com alguma dessas situações?</h3>
+                    <p>Fale agora com nossa equipe especializada e descubra se você tem direito ao Auxílio-Acidente</p>
+                </div>
+                <a href="https://wa.me/554836230110" class="btn-primary btn-large" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Falar com Advogado Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quem Tem Direito -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Quem Tem Direito ao Auxílio-Acidente?</h2>
+                <p class="section-intro">
+                    Veja se você se enquadra em alguma das situações abaixo
+                </p>
+            </div>
+
+            <div class="checklist-grid">
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Trabalhadores com Sequelas Permanentes</h4>
+                        <p>Qualquer segurado do INSS que sofreu acidente ou doença e ficou com sequelas definitivas</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Sequelas Leves, Moderadas ou Graves</h4>
+                        <p>O grau da sequela não importa — desde que seja permanente e reduza sua capacidade laboral</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Profissionais Não Totalmente Incapazes</h4>
+                        <p>Você continua apto para trabalhar, mas com mais dificuldade ou limitações permanentes</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Doenças Ocupacionais</h4>
+                        <p>Doenças desenvolvidas em razão do trabalho que causaram sequelas permanentes</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Acidentes de Trabalho</h4>
+                        <p>Acidentes ocorridos durante o exercício da atividade profissional</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Acidentes Comuns</h4>
+                        <p>Acidentes fora do ambiente de trabalho que resultaram em sequelas permanentes</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Nexo Causal Comprovado</h4>
+                        <p>É necessário comprovar a relação entre o acidente/doença e a sequela permanente</p>
+                    </div>
+                </div>
+
+                <div class="checklist-item">
+                    <div class="check-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="check-content">
+                        <h4>Redução da Capacidade Laboral</h4>
+                        <p>A sequela deve ter reduzido sua capacidade para exercer a função habitual</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert-box">
+                <div class="alert-icon">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <div class="alert-content">
+                    <h4>Não Sabe se Tem Direito?</h4>
+                    <p>
+                        Cada caso é único e merece uma análise técnica especializada. Nossa equipe pode avaliar 
+                        sua situação de forma gratuita e indicar os melhores caminhos para você.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios da Orientação Jurídica -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-white">Por Que Buscar Orientação Jurídica Especializada?</h2>
+                <p class="section-intro text-white">
+                    Contar com o apoio de advogados especializados faz toda a diferença no seu processo
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-number">01</div>
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Evitar Erros Comuns</h3>
+                    <p>
+                        Muitos pedidos são negados por falta de documentação adequada ou má apresentação do caso. 
+                        Com orientação especializada, você evita erros que podem comprometer seu direito.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-number">02</div>
+                    <div class="benefit-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>Maximizar a Comprovação</h3>
+                    <p>
+                        Ajudamos a reunir e apresentar as provas do nexo causal e da sequela permanente da forma 
+                        mais técnica e convincente possível para o INSS.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-number">03</div>
+                    <div class="benefit-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Análise Técnica Completa</h3>
+                    <p>
+                        Fazemos uma análise detalhada de todos os seus documentos médicos, laudos periciais e 
+                        histórico profissional para construir o melhor argumento jurídico.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-number">04</div>
+                    <div class="benefit-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Valores Retroativos</h3>
+                    <p>
+                        Em muitos casos, é possível resgatar valores retroativos à data do acidente (respeitando 
+                        o prazo de 5 anos). Nossa atuação visa identificar e garantir esses valores.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-number">05</div>
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Segurança Jurídica</h3>
+                    <p>
+                        Você terá a tranquilidade de saber que seu caso está sendo conduzido por profissionais 
+                        especializados, com total transparência e acompanhamento em todas as etapas.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-number">06</div>
+                    <div class="benefit-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Atendimento Humanizado</h3>
+                    <p>
+                        Entendemos que cada caso envolve uma pessoa com necessidades reais. Nosso atendimento 
+                        é personalizado, respeitoso e totalmente voltado para o seu bem-estar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais do Escritório -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Por Que Escolher Marcos Orlandi da Silva Advogados?</h2>
+                <p class="section-intro">
+                    Conheça os diferenciais que fazem do nosso escritório referência em Direito Previdenciário
+                </p>
+            </div>
+
+            <div class="differentials-grid">
+                <div class="differential-card highlight">
+                    <div class="diff-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="diff-content">
+                        <h3>Mais de 20 Anos de Atuação</h3>
+                        <p>
+                            Duas décadas de experiência sólida em Direito Previdenciário, com conhecimento 
+                            profundo das leis, jurisprudências e procedimentos do INSS.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="differential-card highlight">
+                    <div class="diff-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <div class="diff-content">
+                        <h3>Especialização Exclusiva</h3>
+                        <p>
+                            Nosso foco é 100% em Direito Previdenciário. Isso significa que toda nossa estrutura, 
+                            conhecimento e estratégias são voltadas exclusivamente para essa área.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="differential-card">
+                    <div class="diff-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="diff-content">
+                        <h3>Atendimento Humanizado</h3>
+                        <p>
+                            Tratamos cada cliente com respeito, empatia e atenção individualizada. Você não é 
+                            apenas um número de processo — você é uma pessoa com direitos e necessidades.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="differential-card">
+                    <div class="diff-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="diff-content">
+                        <h3>Transparência Total</h3>
+                        <p>
+                            Você será informado sobre cada etapa do seu processo, com linguagem clara e acessível. 
+                            Sem surpresas, sem termos complicados — apenas honestidade.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="differential-card">
+                    <div class="diff-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="diff-content">
+                        <h3>Análise em Até 24 Horas</h3>
+                        <p>
+                            Sabemos que tempo é importante. Por isso, nos comprometemos a avaliar tecnicamente 
+                            o seu caso em até 24 horas após o primeiro contato.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="differential-card">
+                    <div class="diff-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <div class="diff-content">
+                        <h3>Atendimento Virtual para Todo o Brasil</h3>
+                        <p>
+                            Através de ferramentas digitais seguras, atendemos clientes em qualquer estado do país, 
+                            com a mesma qualidade e profissionalismo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-lawyer">
+                <div class="lawyer-photo">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+                <div class="lawyer-info">
+                    <h3>Marcos Orlandi da Silva</h3>
+                    <p class="lawyer-title">Advogado Especialista em Direito Previdenciário</p>
+                    <p class="lawyer-description">
+                        Liderando o escritório com mais de duas décadas de experiência, Dr. Marcos Orlandi da Silva 
+                        é referência na defesa dos direitos previdenciários. Sua atuação é pautada pela ética, 
+                        pelo conhecimento técnico aprofundado e pelo compromisso genuíno com o bem-estar de cada cliente.
+                    </p>
+                    <p class="lawyer-mission">
+                        <i class="fas fa-quote-left"></i>
+                        Nossa missão é garantir que você tenha acesso a todos os benefícios previdenciários que a lei 
+                        lhe assegura, com segurança jurídica e atendimento de excelência.
+                        <i class="fas fa-quote-right"></i>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processo de Atendimento -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Como Funciona Nosso Atendimento?</h2>
+                <p class="section-intro">
+                    Um processo simples, transparente e totalmente pensado para o seu conforto
+                </p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">
+                        <span>1</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Você Envia Seus Dados</h3>
+                        <p>
+                            Preencha o formulário desta página ou entre em contato pelo WhatsApp. 
+                            Informe sua situação de forma resumida: o que aconteceu, quando ocorreu 
+                            e quais sequelas você tem.
+                        </p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                </div>
+
+                <div class="process-arrow">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">
+                        <span>2</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Nossa Equipe Analisa Seu Caso</h3>
+                        <p>
+                            Em até 24 horas, nossa equipe especializada fará uma análise técnica preliminar 
+                            do seu caso. Verificaremos documentos, histórico e viabilidade jurídica.
+                        </p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+
+                <div class="process-arrow">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">
+                        <span>3</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Você Fala com um Advogado</h3>
+                        <p>
+                            Após a análise, você receberá orientação jurídica direta de um advogado especializado. 
+                            Explicaremos seus direitos, possibilidades e os próximos passos de forma clara e objetiva.
+                        </p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-box">
+                <div class="cta-content">
+                    <h3>Pronto para dar o primeiro passo?</h3>
+                    <p>Inicie seu atendimento agora mesmo pelo WhatsApp ou preencha o formulário no topo desta página</p>
+                </div>
+                <a href="https://wa.me/554836230110" class="btn-primary btn-large" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Iniciar Atendimento Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prova Social -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+                <p class="section-intro">
+                    Veja a experiência de pessoas que confiaram em nosso trabalho
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Fui muito bem atendida desde o primeiro contato. A equipe é muito atenciosa e 
+                        explica tudo com clareza. Me senti acolhida e segura durante todo o processo."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <p class="author-name">Maria R.</p>
+                            <p class="author-location">Florianópolis - SC</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Profissionais extremamente competentes e transparentes. Responderam todas as minhas 
+                        dúvidas e me mantiveram informado sobre cada etapa. Recomendo muito!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JS</div>
+                        <div class="author-info">
+                            <p class="author-name">João S.</p>
+                            <p class="author-location">Curitiba - PR</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Eu não sabia que tinha direito ao auxílio-acidente. A equipe me explicou tudo e 
+                        me ajudou a reunir os documentos. Atendimento nota 10!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div class="author-info">
+                            <p class="author-name">Ana P.</p>
+                            <p class="author-location">Porto Alegre - RS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "O Dr. Marcos e sua equipe são muito profissionais. Me passaram muita confiança 
+                        e segurança. Fiquei muito satisfeito com o atendimento recebido."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CF</div>
+                        <div class="author-info">
+                            <p class="author-name">Carlos F.</p>
+                            <p class="author-location">São Paulo - SP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Excelente escritório! Tive meu caso analisado rapidamente e recebi todas as 
+                        orientações necessárias. Muito obrigada pela atenção e pelo cuidado."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LM</div>
+                        <div class="author-info">
+                            <p class="author-name">Luciana M.</p>
+                            <p class="author-location">Rio de Janeiro - RJ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Profissionais muito dedicados e atenciosos. Tiraram todas as minhas dúvidas 
+                        e me guiaram em todo o processo. Super recomendo!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RS</div>
+                        <div class="author-info">
+                            <p class="author-name">Roberto S.</p>
+                            <p class="author-location">Belo Horizonte - MG</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="google-rating">
+                <div class="rating-badge">
+                    <i class="fab fa-google"></i>
+                    <div class="rating-info">
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="rating-text"><strong>5.0</strong> baseado em avaliações no Google</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="section section-cta">
+        <div class="container">
+            <div class="final-cta">
+                <div class="cta-final-content">
+                    <h2>Não Deixe Seu Direito Prescrever</h2>
+                    <p class="cta-final-text">
+                        O prazo para solicitar valores retroativos do Auxílio-Acidente é de até 5 anos. 
+                        Quanto mais você espera, menos você pode receber. Fale agora com nossa equipe 
+                        e garanta que seus direitos sejam preservados.
+                    </p>
+                    <div class="cta-features">
+                        <div class="cta-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Análise gratuita em 24h</span>
+                        </div>
+                        <div class="cta-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Atendimento em todo o Brasil</span>
+                        </div>
+                        <div class="cta-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Especialistas em Direito Previdenciário</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/554836230110" class="btn-primary btn-xl pulse" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Falar Agora com um Advogado pelo WhatsApp
+                    </a>
+                    <p class="cta-phone">
+                        <i class="fas fa-phone-alt"></i> Ou ligue: <strong>(48) 3623-0110</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Marcos Orlandi da Silva Advogados</h4>
+                    <p>Especialistas em Direito Previdenciário com mais de 20 anos de experiência.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/554836230110" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-phone-alt"></i> (48) 3623-0110</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Atendimento Virtual para Todo o Brasil</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Áreas de Atuação</h4>
+                    <ul>
+                        <li>Auxílio-Acidente</li>
+                        <li>Direito Previdenciário</li>
+                        <li>Benefícios do INSS</li>
+                        <li>Sequelas Permanentes</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Marcos Orlandi da Silva Advogados. Todos os direitos reservados.</p>
+                <p class="footer-disclaimer">
+                    Este website tem caráter meramente informativo. As informações aqui contidas não constituem 
+                    promessa de resultado ou garantia de êxito em processos judiciais. Cada caso é único e deve 
+                    ser analisado individualmente.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/554836230110" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
